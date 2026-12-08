@@ -5,6 +5,8 @@ description: "Le richieste più efficaci a un assistente AI contano circa 21 par
 publishedAt: 2026-12-08
 lang: it
 seriesOrder: 0
+image: /images/blog/come-scrivere-richieste-assistente-ai.jpg
+imageCredit: 'Immagine di copertina generata con intelligenza artificiale.'
 ---
 
 In breve: la qualità di una risposta dell'AI dipende in buona parte da come è scritta la domanda. Secondo la guida di Google per gli utenti di Gemini in Workspace (edizione di aprile 2024), le richieste che funzionano meglio contano in media circa 21 parole, mentre quelle che le persone scrivono di solito ne hanno meno di nove. La differenza non sta nelle formule magiche, ma in poche informazioni che chi scrive dà per scontate: chi deve rispondere, a chi, con quale scopo e in che forma.
